@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.xbt916-svg/autosxchange-mcp",
+  "title": "AutosXchange Automotive & Motorcycle Marketplace",
+  "description": "Live US, UK & France car/motorcycle listings, VIN price drops, OTD quotes & local dealer AI agents.",
+  "repository": {
+    "url": "https://github.com/xbt916-svg/autosxchange-mcp",
+    "source": "github"
+  },
+  "version": "1.3.0",
+  "websiteUrl": "https://autos-xchange.com/developers",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://autos-xchange.com/api/mcp"
+    }
+  ]
+}
