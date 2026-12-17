@@ -1,4 +1,6 @@
 # AutosXchange MCP & A2A Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xbt916-svg-autosxchange-mcp-ffb7dc3d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xbt916-svg-autosxchange-mcp-ffb7dc3d)
+
 
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-com.autos--xchange%2Fautosxchange--mcp-0b0b0c)](https://registry.modelcontextprotocol.io/v0.1/servers/com.autos-xchange%2Fautosxchange-mcp/versions/latest)
 [![Glama Connector](https://img.shields.io/badge/Glama-AutosXchange%20MCP-0b0b0c)](https://glama.ai/mcp/connectors/com.autos-xchange/autosxchange-mcp)
