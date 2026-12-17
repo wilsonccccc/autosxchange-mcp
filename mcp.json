@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "autosxchange": {
+      "type": "streamable-http",
+      "url": "https://autos-xchange.com/api/mcp"
+    }
+  }
+}

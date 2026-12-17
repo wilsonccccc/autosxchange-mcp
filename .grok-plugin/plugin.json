@@ -1,0 +1,11 @@
+{
+  "name": "autosxchange",
+  "version": "1.4.0",
+  "description": "Live US, UK & France car and motorcycle listings, VIN price drops, OTD quotes, and 24,000+ dealership AI agents via AutosXchange MCP.",
+  "mcpServers": {
+    "autosxchange": {
+      "type": "streamable-http",
+      "url": "https://autos-xchange.com/api/mcp"
+    }
+  }
+}

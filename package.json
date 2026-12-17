@@ -1,0 +1,40 @@
+{
+  "name": "@autosxchange/mcp",
+  "version": "1.4.0",
+  "description": "Official AutosXchange MCP server bridge: 2M+ live US, UK & France car and motorcycle listings, VIN price-drop history, OTD quotes, and 24,000+ dealership AI agents.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "autosxchange-mcp": "src/index.mjs"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node --check src/index.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "automotive",
+    "cars",
+    "motorcycles",
+    "vin",
+    "otd-quote",
+    "dealership",
+    "vehicle-listings",
+    "a2a",
+    "autosxchange"
+  ],
+  "author": "AutosXchange LLC <dealers@autos-xchange.com> (https://autos-xchange.com)",
+  "license": "MIT",
+  "homepage": "https://autos-xchange.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xbt916-svg/autosxchange-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xbt916-svg/autosxchange-mcp/issues"
+  }
+}

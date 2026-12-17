@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "autosxchange",
+  "version": "1.4.0",
+  "description": "Live automotive & motorcycle marketplace MCP server: 2M+ US, UK & France listings, VIN price-drop history, market valuations, itemized OTD quotes, and 24,000+ local dealership AI agents.",
+  "author": {
+    "name": "AutosXchange LLC",
+    "email": "dealers@autos-xchange.com",
+    "url": "https://autos-xchange.com"
+  },
+  "homepage": "https://autos-xchange.com/developers",
+  "repository": "https://github.com/xbt916-svg/autosxchange-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "autosxchange",
+    "automotive",
+    "cars",
+    "motorcycles",
+    "vin",
+    "otd-quote",
+    "dealership",
+    "market-value",
+    "a2a"
+  ]
+}

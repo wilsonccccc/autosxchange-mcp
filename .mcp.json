@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "autosxchange": {
+      "type": "streamable-http",
+      "url": "https://autos-xchange.com/api/mcp",
+      "note": "Official AutosXchange hosted Streamable HTTP MCP server (US, UK, France live cars & motorcycles, VIN intel, OTD quotes, 24,000+ dealer agents). Free evaluation works without an API key; optional X-Agent-Key unlocks Developer/Scale/Enterprise tiers at https://autos-xchange.com/developers."
+    }
+  }
+}
